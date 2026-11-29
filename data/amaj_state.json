@@ -73,13 +73,14 @@
     ],
     "activeZoneIndex": 6,
     "lastDailyUpdateDate": "2026-11-29",
-    "lastWeeklyCompetitorDate": "2026-11-03",
+    "lastWeeklyCompetitorDate": "2026-11-29",
     "githubConnected": true,
     "githubUsername": "sheikhzade10-sys",
     "githubRepoFullName": "sheikhzade10-sys/amaj-packaging-lead-bot",
     "githubBranch": "main",
     "githubToken": "",
-    "githubLastSyncAt": "2026-11-06T10:06:16.787Z"
+    "githubLastSyncAt": "2026-11-29T19:22:55.608Z",
+    "paused": true
   },
   "leads": [
     {
@@ -1435,6 +1436,15 @@
   ],
   "competitorReports": [
     {
+      "id": "comp-rep-1795980172783",
+      "timestamp": "2026-11-29T19:22:52.783Z",
+      "periodType": "اجرای دستی",
+      "competitorsCount": 0,
+      "summaryText": "مورد رقابتی جدیدی خارج از لیست قبلی یافت نشد (جلوگیری از تکرار).",
+      "dispatchedBale": false,
+      "dispatchedTelegram": false
+    },
+    {
       "id": "comp-rep-seed-1",
       "timestamp": "2026-11-03T06:46:54.166Z",
       "periodType": "هفتگی خودکار",
@@ -1758,6 +1768,6 @@
     }
   ],
   "nextScheduledRunAt": "2026-11-29T21:22:52.548Z",
-  "nextWeeklyCompetitorRunAt": "2026-11-10T10:46:54.166Z",
-  "isRunningCycle": true
+  "nextWeeklyCompetitorRunAt": "2026-12-06T19:22:52.783Z",
+  "isRunningCycle": false
 }
