@@ -1299,6 +1299,11 @@ function generateUrbanAndIndustrialLead(region, guild, variantIndex) {
 
 async function main() {
   const state = loadState();
+  if (state.config?.paused) {
+    console.log('Amaj Lead Hunter is currently PAUSED until further notice. Exiting without scanning or dispatching.');
+    return;
+  }
+
   const forceRun = String(process.env.FORCE_RUN || '').toLowerCase() === 'true';
 
   if (!forceRun && state.cycleReports?.length > 0) {
